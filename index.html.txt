@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Enginer Roki Chowdhury - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Enginer Roki Chowdhury</h1>
+    <p>Web Developer | HTML | CSS | Bootstrap | Python-Django</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate web developer skilled in HTML, CSS, Bootstrap, and Django. I specialize in creating dynamic and responsive websites and web applications. I have completed my SSC and currently focusing on real-world web development projects.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>Bootstrap</li>
+      <li>Python</li>
+      <li>Django</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Django Portfolio Website</h3>
+      <p>My personal portfolio built with Django, showcasing my skills and projects.</p>
+      <a href="https://roki12345676.pythonanywhere.com" target="_blank">🔗 Live Demo</a>
+    </div>
+    <!-- Add more projects here -->
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: roki.dev@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/roki12345676" target="_blank">github.com/roki12345676</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Enginer Roki Chowdhury</p>
+  </footer>
+</body>
+</html>
